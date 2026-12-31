@@ -1,0 +1,194 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+ \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generated PDF is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+ \item\small{
+   {#1 \vspace{-2pt}}
+ }
+}
+
+\newcommand{\resumeSubheading}[4]{
+ \vspace{-2pt}\item
+   \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+     \textbf{#1} & #2 \\
+     \textit{\small#3} & \textit{\small #4} \\
+   \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+   \item
+   \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+     \textit{\small#1} & \textit{\small #2} \\
+   \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+   \item
+   \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+     \small#1 & #2 \\
+   \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+   {\Large \textbf{Nandanavanam Chaitanya Prasad}} \\[6pt]
+   \faEnvelope\
+   \href{mailto:nchaitanya.1002@gmail.com}{nchaitanya.1002@gmail.com}
+   \quad  \quad
+   \faPhone\
+   +91~8688896478
+   \quad  \quad
+   \faLinkedin\
+   \href{https://www.linkedin.com/in/chaitanya-prasad-nandanavanam}{Chaitanya Prasad Nandanavanam}
+\end{center}
+
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+ \resumeSubHeadingListStart
+ \item\small{Test Engineer with expertise in quality engineering across complex enterprise applications — test planning, design, and execution spanning manual and automated functional, integration, regression, and end-to-end testing. Designs, develops, and maintains automated test suites (Playwright, Cypress, Robot Framework) and reusable automation assets integrated into CI/CD pipelines. Skilled in requirements analysis, risk-based testing, defect management, triage, and root-cause analysis across Agile and DevOps practices, including microservices and event-driven architectures. Adaptable across multiple applications with fast ramp-up; a strong communicator with technical and non-technical stakeholders, and hands-on with AI-assisted testing (Playwright MCP, Cursor/Kiro).}
+ \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+   \small{\item{
+     \vspace{4pt}
+    \textbf{Programming Languages}{: JavaScript, TypeScript, SQL} \\
+    \vspace{4pt}
+    \textbf{Automation Frameworks}{: Playwright, Cypress, Robot Framework, Cucumber BDD, Page Object Model (POM), REST API Testing} \\
+    \vspace{4pt}
+    \textbf{Tools \& Platforms}{: JIRA, Postman, Zephyr, Git, GitHub, GitHub Actions, AWS, Playwright MCP, Cursor, Kiro, GitHub Copilot, Testim, KaneAI, IntelliJ} \\
+    }}
+\end{itemize}
+
+%-----------WORK EXPERIENCE-----------
+\section{Work Experience}
+
+\resumeSubHeadingListStart
+     \resumeProjectHeading
+     {\textbf{QA Automation Engineer} $-$ Endava (Client - Evernorth Health Services - PBM Domain) $|$\emph{August 2023 - Present}}{
+
+         }
+         \vspace{-5pt}
+         \resumeItemListStart
+           \resumeItem{Led test planning, design, and execution for complex enterprise healthcare applications — spanning manual and automated functional, integration, regression, and end-to-end testing.}
+
+           \resumeItem{Architected AI/LLM test tooling via a Spec-Driven Development (SDD) workflow with Cursor/Kiro intelligent agents that converts user stories and acceptance criteria into structured, automatable test conditions, accelerating authoring and refactoring behind review gates.}
+
+           \resumeItem{Leveraged Playwright MCP and Cursor/Kiro built-in agent browsers with custom Cursor/Kiro rules for agent-based browser reconnaissance — inspecting DOM structures, validating robust locators, and generating Cucumber UI and API automation scripts aligned with existing framework conventions.}
+
+           \resumeItem{Designed, developed, and maintained automated test suites (Playwright, Cypress, Robot Framework) on the Page Object Model, building reusable automation assets that improved test coverage and execution reliability across 4,000+ scenarios.}
+
+           \resumeItem{Integrated automated testing into CI/CD pipelines (GitHub Actions) with Git/GitHub version control — parallel execution, pull-request validation, and nightly regression within Agile and DevOps testing practices.}
+
+           \resumeItem{Performed API testing with Postman and validated microservices and event-driven architectures across cloud-native systems — verifying business logic, data integrity, and integration workflows.}
+
+           \resumeItem{Optimized automation framework architecture and regression strategy, achieving a 95\% automation pass rate while reducing flaky test failures and improving execution reliability.}
+
+           \resumeItem{Conducted requirements analysis and risk-based testing to prioritize coverage, and performed defect management — triage, root-cause analysis, and reporting — in JIRA.}
+
+           \resumeItem{Supported multiple applications within the PBM program, ramping up quickly on new modules, technologies, and business processes while staying effective amid changing priorities.}
+
+           \resumeItem{Partnered with developers, product owners, business analysts, and project teams across Agile ceremonies, communicating effectively with technical and non-technical stakeholders.}
+         \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+%-----------EDUCATION-----------
+\section{Education}
+ \resumeSubHeadingListStart
+   \resumeSubheading
+     {Jawaharlal Nehru Technological University}{Kakinada, AP}
+     {Bachelor of Technology in Electrical and Electronics Engineering}{Aug 2019 - May 2023}
+ \resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+\vspace{4pt}
+\begin{itemize}
+\item ISTQB Certified Tester Foundation Level v4.0 (CTFL)
+\item AWS Certified AI Practitioner
+\item AWS Certified Cloud Practitioner
+
+\end{itemize}
+\end{document}
